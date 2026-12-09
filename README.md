@@ -2,7 +2,7 @@
 
 > A curated, opinionated, **non-BS** library of the best resources for **building and evaluating AI agents** — papers, blog posts, talks, courses, tools, and benchmarks.
 
-Maintained by [**BenchFlow**](https://benchflow.ai) · Join our [**Discord**](https://discord.gg/mZ9Rc8q8W3)
+Maintained by [**BenchFlow**](https://benchflow.ai) · Join our [**Discord**](https://discord.gg/mZ9Rc8q8W3) · Sibling list: [**Awesome RL**](https://github.com/benchflow-ai/awesome-rl)
 
 Most "awesome" lists are link dumps. This one is **annotated and verified**: every entry says *what it is and why it belongs*, URLs are checked, quotes are verbatim, and dead/abandoned tools are pruned (not silently listed). It was assembled by:
 
@@ -466,6 +466,8 @@ Most "awesome" lists are link dumps. This one is **annotated and verified**: eve
 ## 11 · RL for science (reinforcement learning for scientific discovery, agentic RL, RLVR for science, scaling RL on science)
 
 Reinforcement learning (RL) for science trains a model or agent on scientific tasks and updates it from a reward. The reward can come from a test on a numerical result, a simulator, a proof checker, a chemistry toolkit, a rubric written by a scientist, or a physical experiment. Older scientific RL controls instruments and searches design spaces: tokamak plasmas, accelerator beams, molecules, algorithms. Newer work post-trains large language models with RL on science problems (RLVR for science, short for RL with verifiable rewards), and trains agents that read papers, write code and analyse data over many steps (agentic RL for science). Both depend on RL environments for science: tasks with graders that a model can practise on. Scaling RL on science means giving a model more to learn from through rewards: more scientific tasks whose results a program can check, in more sciences, over longer agent runs, with more training compute. The tasks are usually the hard part, since each one needs a grader that checks the science itself; [11h](#11h--scaling-rl-on-science) collects work on scaling RL on science. This list collects papers, open models, environments, benchmarks, companies and events on RL for scientific discovery. Every entry links to a public source, and each description restates what that source says.
+
+For RL beyond science (algorithms, RLVR and reasoning, agentic RL, RL environments, reward models and verifiers, reward hacking, RL infrastructure and scaling RL compute), see the sibling list [Awesome RL](https://github.com/benchflow-ai/awesome-rl), which carries this section too.
 
 ### 11a · Overviews & analysis
 
