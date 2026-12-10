@@ -340,6 +340,8 @@ Most "awesome" lists are link dumps. This one is **annotated and verified**: eve
 
 **Must-reads:** Yan (llm-evaluators) · Hamel (llm-judge) · Shankar (EvalGen)
 
+- **[Holding a high-scoring assessment with partial coverage](https://github.com/hermes-labs-ai/hermes-rubric/blob/eefee5413d2c6749763c5f70ba7848e5ee30db70/examples/junit/examples/partial.md)** — Hermes Labs · *worked example* — A synthetic assessment scores 9.0/10 after inspecting 29 of 77 bytes. The example policy holds it, and the [offline replay](notes/articles/coverage-aware-ci-gate.md) shows how to distinguish a hold from a failed assessment in CI. 🆕
+
 ## 9 · Agent-specific evaluation (trajectories, tool use, multi-turn, world state, multi-agent, localization)
 
 - **[Demystifying Evals for AI Agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)** — Anthropic — <https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents> · *blog* — Grade the final env state (flight-booking via SQL); outcome vs trajectory; isolation; pass@k vs pass^k.
