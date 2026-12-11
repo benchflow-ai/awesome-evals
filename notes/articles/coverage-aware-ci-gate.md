@@ -30,15 +30,17 @@ This example uses `skipped` to make the hold visible in the report. Make CI prop
 
 ## Use the same gate in GitHub Actions
 
-After a trusted producer writes `artifacts/assessment.json`, add this step to a job with Bash and Python 3.10 or later. It evaluates the saved artifact and writes JUnit without model calls.
+After a trusted producer writes `artifacts/assessment.json`, add this step to a job with Bash and Python 3.10 or later. The pinned action accepts saved assessments from Hermes Rubric 1.3.0 or 1.2.3 with assessment schema `1.0` and receipt schema `1.1`. It evaluates the saved artifact and writes JUnit without model calls. [Producer and schema contract](https://github.com/hermes-labs-ai/hermes-rubric/blob/df4bfb27da4944e537d34e9d747a2637688998b0/examples/junit/README.md#use-the-github-action)
 
 ```yaml
 - name: Gate the saved assessment
-  uses: hermes-labs-ai/hermes-rubric/.github/actions/assessment-gate@87254a798a7fe7737b2094952509cfe7ad1cc716
+  uses: hermes-labs-ai/hermes-rubric/.github/actions/assessment-gate@df4bfb27da4944e537d34e9d747a2637688998b0
   with:
     minimum-score: "8"
     report-path: ${{ runner.temp }}/assessment-junit.xml
     cases: release=artifacts/assessment.json
 ```
 
-Keep the default step failure behavior in a real gate. If you upload the JUnit report, configure that upload to run after a failed gate. The [hosted consumer replay](https://github.com/roli-lpci/awesome-evals/actions/runs/48726137128) ran the pinned action from a separate repository against public synthetic inputs. It checked the step outcome and report for the complete, below-threshold, partial and missing-assessment cases. The replay continued after expected failures to make those assertions.
+Keep the default step failure behavior in a real gate. If you upload the JUnit report, configure that upload to run after a failed gate. Rubric's smoke test paired assessments generated with the published 1.3.0 wheel and scripted responses with a frozen 1.2.3 assessment. [Rubric CI at the pinned commit](https://github.com/hermes-labs-ai/hermes-rubric/actions/runs/48739671245)
+
+A separate consumer workflow checked the pinned action's outcome and JUnit report against frozen 1.2.3 complete, below-threshold, and partial assessments, a missing file, and a complete assessment generated with the published 1.3.0 wheel. The replay continued after expected failures to make those assertions. [Hosted consumer replay](https://github.com/roli-lpci/awesome-evals/actions/runs/48740021200)
