@@ -342,6 +342,7 @@ Most "awesome" lists are link dumps. This one is **annotated and verified**: eve
 
 ## 9 · Agent-specific evaluation (trajectories, tool use, multi-turn, world state, multi-agent, localization)
 
+- **[RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?](https://arxiv.org/abs/2611.41314)** — Wu et al., 2026 — <https://github.com/JunhaoWu7/RIFT> · *benchmark* — Coding agents reconstruct interactive scenes from a single photograph in MuJoCo, Isaac Sim, or SAPIEN; submitted scenes and clean offline code rebuilds are scored against hidden references, including articulation and simulated robot manipulation. [Data](https://huggingface.co/datasets/JunhaoWu7/RIFT) · [Leaderboard](https://rift-team.github.io/). 🆕
 - **[Demystifying Evals for AI Agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)** — Anthropic — <https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents> · *blog* — Grade the final env state (flight-booking via SQL); outcome vs trajectory; isolation; pass@k vs pass^k.
 - **[τ-bench / τ²-bench](https://arxiv.org/abs/2406.12045)** — Sierra — <https://arxiv.org/abs/2406.12045> · <https://github.com/sierra-research/tau-bench> · *paper/repo* — DB-state-diff grading; user simulation; pass^k; empty-result as explicit fail.
 - **[Benchmarking AI Agents](https://sierra.ai/blog/benchmarking-ai-agents)** — Sierra — <https://sierra.ai/blog/benchmarking-ai-agents> · *blog* — The motivation behind τ-bench.
