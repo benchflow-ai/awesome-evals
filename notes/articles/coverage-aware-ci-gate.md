@@ -27,3 +27,18 @@ cat "$report_dir"/*.xml
 | `partial` | Skipped with a hold reason | `1` |
 
 This example uses `skipped` to make the hold visible in the report. Make CI propagate the actual process exit status. A dashboard that treats skipped tests as advisory can otherwise hide the hold. Keep the native assessment alongside JUnit when reviewers need to inspect coverage or citations. The fixture and scripted scores exercise the policy and report handling. [Exporter policy and controls](https://github.com/hermes-labs-ai/hermes-rubric/blob/eefee5413d2c6749763c5f70ba7848e5ee30db70/examples/junit/README.md)
+
+## Use the same gate in GitHub Actions
+
+After a trusted producer writes `artifacts/assessment.json`, add this step to a job with Bash and Python 3.10 or later. It evaluates the saved artifact and writes JUnit without model calls.
+
+```yaml
+- name: Gate the saved assessment
+  uses: hermes-labs-ai/hermes-rubric/.github/actions/assessment-gate@87254a798a7fe7737b2094952509cfe7ad1cc716
+  with:
+    minimum-score: "8"
+    report-path: ${{ runner.temp }}/assessment-junit.xml
+    cases: release=artifacts/assessment.json
+```
+
+Keep the default step failure behavior in a real gate. If you upload the JUnit report, configure that upload to run after a failed gate. The [hosted consumer replay](https://github.com/roli-lpci/awesome-evals/actions/runs/48726137128) ran the pinned action from a separate repository against public synthetic inputs. It checked the step outcome and report for the complete, below-threshold, partial and missing-assessment cases. The replay continued after expected failures to make those assertions.
