@@ -174,6 +174,7 @@ Most "awesome" lists are link dumps. This one is **annotated and verified**: eve
 - **[Mastra scorers](https://github.com/mastra-ai/mastra)** — <https://github.com/mastra-ai/mastra> (`mastra.ai/docs/evals/overview`) — 🆕 model-graded/rule/statistical scorers, live evals, CI, in the Mastra agent framework.
 - **[Open Multi-Agent evaluation](https://github.com/open-multi-agent/open-multi-agent)** — Open Multi-Agent — <https://github.com/open-multi-agent/open-multi-agent/blob/main/docs/evaluation.md> · *tool/framework* — 🆕 TypeScript-native, versioned EvalSets with offline JSON/Markdown/JUnit reports, baseline regression gates for CI, and opt-in production sampling that scores settled runs asynchronously without changing their results.
 - **[Vercel agent-eval](https://github.com/vercel-labs/agent-eval)** — <https://github.com/vercel-labs/agent-eval> — 🆕 A/B-test coding agents (Claude Code, Codex, Cursor) on custom tasks; pass-rate dashboards.
+- **[Evalkeeper](https://github.com/seanhudson/evalkeeper)** — Sean Hudson — <https://github.com/seanhudson/evalkeeper> — 🆕 MIT eval harness that runs inside a TypeScript app: per-feature answer keys a person confirms, models compared on accuracy, must-pass misses, speed and cost, and a weekly drift check on the live model.
 - **[Autoevals](https://github.com/braintrustdata/autoevals)** — Braintrust — <https://github.com/braintrustdata/autoevals> — OSS scorer library (Factuality, relevance, security…) across Py/JS/Go/Ruby.
 
 ### 5c · RAG / retrieval evaluation
