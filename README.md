@@ -140,6 +140,8 @@ Most "awesome" lists are link dumps. This one is **annotated and verified**: eve
 
 **Must-reads:** Lee (eval infra) · Braintrust (three pillars)
 
+
+- **[Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)** — molly554 — https://github.com/molly554/whiteboard-ai-tutor · *code + recorded artifacts* — Compares structured drawing outputs by replaying JSON instructions and reviewing the rendered boards, illustrating why syntactically valid output can still be geometrically wrong. ⚠️ Maintainer-run, small-sample evaluation; no independent classroom outcomes.
 ## 5 · Evaluation infrastructure (the eval stack: datasets, scorers, online/offline, tracing, CI)
 
 *(All repos URL-verified via GitHub API, Jun 2026. `🆕` = released/expanded 2025–2026. `⚠️` = caveat/discontinued.)*
