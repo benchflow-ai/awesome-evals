@@ -137,6 +137,7 @@ Most "awesome" lists are link dumps. This one is **annotated and verified**: eve
 - **[Inside the LLM Call: GenAI Observability with OpenTelemetry](https://opentelemetry.io/blog/2026/genai-observability/)** — OpenTelemetry (blog) — <https://opentelemetry.io/blog/2026/genai-observability/> · *blog* — Walkthrough of emitting and reading GenAI spans (token usage, finish reasons, tool calls) — concrete intro to the trace surface for practitioners not steeped in OTel. 🆕
 - **[W&B Weave — tracing & evaluation toolkit](https://docs.wandb.ai/weave)** — Weights & Biases — <https://docs.wandb.ai/weave> · *docs* — @weave.op trace trees (inputs/outputs/cost/latency) plus a scorer-based eval harness — a widely used surface for grading both traces and outputs. 🆕
 - **[Laminar — open-source observability for AI agents](https://laminar.sh/)** — Laminar — <https://laminar.sh/> · *tool* — OTel-native, agent-specific: transcript view, SQL-over-traces, and a rollout debugger — purpose-built for grading multi-step agent trajectories rather than single LLM calls. 🆕
+- **[StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs](https://arxiv.org/abs/2505.20139)** — Yang et al. — <https://arxiv.org/abs/2505.20139> · *benchmark* — Checks syntax, required fields and rendered content separately. Valid JSON can omit an affiliation, and a page can render with the wrong number of table rows. 🆕
 
 **Must-reads:** Lee (eval infra) · Braintrust (three pillars)
 
