@@ -170,6 +170,7 @@ Most "awesome" lists are link dumps. This one is **annotated and verified**: eve
 - **[Coder Eval](https://github.com/UiPath/coder_eval)** — UiPath — <https://github.com/UiPath/coder_eval> · <https://coder-eval.com/docs> — 🆕 treats **skill activation as a measurable variable**: `skill_triggered` over a labelled dataset yields suite-level precision/recall/F1 gates (cf. §3). Harness-level, not leaderboard-level. ~0.1k★.
 
 ### 5b · TypeScript/JS-native eval runners
+- **[agent-inspect](https://github.com/rajudandigam/agent-inspect)** — Raju Dandigam — <https://github.com/rajudandigam/agent-inspect> — Runs tool-use checks on saved Node.js agent traces in CI. 🆕
 - **[evalite](https://github.com/mattpocock/evalite)** — Matt Pocock — <https://github.com/mattpocock/evalite> — 🆕 local-first eval runner on Vitest; `.eval.ts` files, web UI, cost-aware.
 - **[Mastra scorers](https://github.com/mastra-ai/mastra)** — <https://github.com/mastra-ai/mastra> (`mastra.ai/docs/evals/overview`) — 🆕 model-graded/rule/statistical scorers, live evals, CI, in the Mastra agent framework.
 - **[Open Multi-Agent evaluation](https://github.com/open-multi-agent/open-multi-agent)** — Open Multi-Agent — <https://github.com/open-multi-agent/open-multi-agent/blob/main/docs/evaluation.md> · *tool/framework* — 🆕 TypeScript-native, versioned EvalSets with offline JSON/Markdown/JUnit reports, baseline regression gates for CI, and opt-in production sampling that scores settled runs asynchronously without changing their results.
