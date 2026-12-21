@@ -210,11 +210,13 @@ Most "awesome" lists are link dumps. This one is **annotated and verified**: eve
 ### 5f · Observability + eval platforms (tracing · datasets · online/offline · CI)
 - **[Arize Phoenix](https://github.com/Arize-ai/phoenix)** — <https://github.com/Arize-ai/phoenix> — OSS OTel tracing + response/retrieval evals + datasets/experiments. **(MUST)**
 - **[Langfuse](https://github.com/langfuse/langfuse)** — <https://github.com/langfuse/langfuse> — OSS: evals (LLM-judge, feedback, manual labeling), datasets/experiments, prompt mgmt; self-hostable. 🆕
+- **[LangWatch](https://github.com/langwatch/langwatch)** — LangWatch — <https://github.com/langwatch/langwatch> · <https://langwatch.ai/docs> — OSS LLM/agent evaluation, testing and observability platform: tracing, datasets, online/offline evals, and agent simulations; self-hostable. 🆕
 - **[Opik](https://github.com/comet-ml/opik)** — Comet — <https://github.com/comet-ml/opik> — 🆕 fully-OSS eval + observability (judges, datasets, CI-runnable evals).
 - **[W&B Weave](https://github.com/wandb/weave)** — <https://github.com/wandb/weave> — `weave.Evaluation` scorers (exact/regex/model-graded/embedding) + Guardrails; comparison dashboards. 🆕 (Humanloop's migration target.)
 - **[Braintrust](https://www.braintrust.dev/docs/start/eval-sdk)** — <https://www.braintrust.dev/docs/start/eval-sdk> (offline-eval-guide) — `Eval()` over golden datasets; offline vs online. **(MUST)**
 - **[Patronus AI](https://www.patronus.ai/)** — <https://www.patronus.ai/> (`github.com/patronus-ai`) — 🆕 research-grade judges (Lynx, GLIDER, **Percival** agent-failure debugger), experiments, multimodal judge.
 - **[Maxim AI](https://www.getmaxim.ai/)** — <https://www.getmaxim.ai/> — 🆕 agent **simulation** + eval + observability across thousands of scenarios/personas.
+- **[LangWatch Scenario](https://github.com/langwatch/scenario)** — LangWatch — <https://github.com/langwatch/scenario> · <https://langwatch.ai/scenario> — OSS agent simulation-testing framework: simulated users drive multi-turn conversations against your agent, with judging and custom assertions at any point; Python, TypeScript and Go. 🆕
 - **[Galileo](https://galileo.ai/)** — <https://galileo.ai/> — Luna evaluators + Agentic Evaluations.
 - **[Vellum](https://www.vellum.ai/)** — <https://www.vellum.ai/> — visual workflows + offline/online evals scoring every production run.
 - **[Helicone](https://github.com/helicone/helicone)** — <https://github.com/helicone/helicone> — OSS gateway + observability; "Scores" ingests external eval results.
