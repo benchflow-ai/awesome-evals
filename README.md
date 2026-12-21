@@ -425,6 +425,8 @@ Most "awesome" lists are link dumps. This one is **annotated and verified**: eve
 
 **Must-reads:** Anthropic (demystifying) · τ-bench · Lee (pass@k)
 
+
+- **[Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent)** — Lynote AI — <https://github.com/lynote-ai/ai-study-agent> · *benchmark + skill* — Scripted student exchanges and code-based checks compare confirmation behavior, restricted actions and source quoting; the mock runner provides reproducible positive/negative controls. ⚠️ Maintainer-authored cases and JSON-in-reply calls; no independent learning-outcome evidence.
 ## 10 · Safety / adversarial evaluation (prompt injection, jailbreaks, action-authorization, benchmark auditing)
 
 - **[BenchJack: Systematically Auditing AI Agent Benchmarks](https://arxiv.org/abs/2605.12673)** — Wang, Li, Mang, Cheung, Sen, Song (incl. Dawn Song) — <https://arxiv.org/abs/2605.12673> · *paper* — Reward hacking emerges spontaneously in frontier models; an 8-pattern flaw taxonomy + a 30-question Agent-Eval checklist; "benchmarks must be secure by design."
