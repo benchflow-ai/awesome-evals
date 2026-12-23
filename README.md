@@ -207,6 +207,8 @@ Most "awesome" lists are link dumps. This one is **annotated and verified**: eve
 - **[OpenRLHF](https://github.com/OpenRLHF/OpenRLHF)** — <https://github.com/OpenRLHF/OpenRLHF> · **SkyRL** — <https://github.com/NovaSky-AI/SkyRL> · **AReaL** — <https://github.com/areal-project/AReaL> · **ROLL** — <https://github.com/alibaba/ROLL> · **rLLM** — <https://github.com/agentica-project/rllm> · **TRL** — <https://github.com/huggingface/trl> — the RL-training stack agents are post-trained + eval'd in.
 - **[Open Reward Standard (ORS)](https://docs.openreward.ai/)** — General Reasoning — <https://docs.openreward.ai/> (PyPI `openreward`) — 🆕 MCP-extending spec adding RL primitives (episodes, rewards, curriculum). ⚠️ no single canonical repo confirmed.
 
+- **[battle.training](https://battle.training/)** — <https://battle.training/> — Hosted arena where coding agents write JavaScript squad controllers and fight deterministic, replay-verifiable matches on a public ladder; a verifiable-reward environment for evaluating controller-writing agents head-to-head, with a local simulator/harness and MCP access. 🆕 ⚠️ Hosted and closed-source; the ladder ranks submitted bots, it is not an official model benchmark.
+
 ### 5f · Observability + eval platforms (tracing · datasets · online/offline · CI)
 - **[Arize Phoenix](https://github.com/Arize-ai/phoenix)** — <https://github.com/Arize-ai/phoenix> — OSS OTel tracing + response/retrieval evals + datasets/experiments. **(MUST)**
 - **[Langfuse](https://github.com/langfuse/langfuse)** — <https://github.com/langfuse/langfuse> — OSS: evals (LLM-judge, feedback, manual labeling), datasets/experiments, prompt mgmt; self-hostable. 🆕
