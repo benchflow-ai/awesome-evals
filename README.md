@@ -726,6 +726,7 @@ This repo ships **143 deep reading notes** in [`notes/`](notes/) — structured 
 - [`notes/articles/`](notes/articles/) — blog posts & practitioner essays
 - [`notes/talks/`](notes/talks/) — 47 transcribed talks, podcasts & lectures (with `[mm:ss]` timestamps)
 - [`notes/papers/`](notes/papers/) — papers surfaced by the citation graph
+- [Claude Code Four Computer Use Schemes Benchmark: Browser 1.48s vs Desktop 5.67s](https://blog.lynxflow.co/en/posts/claude-code-computer-use-four-schemes/) - Empirical latency and stability evaluation comparing four computer-use agent execution paths, plus [Single 24GB GPU Strict JSON Benchmark (Qwen3-14B vs Qwen4-35B-A3B)](https://blog.lynxflow.co/en/posts/qwen3-14b-vs-qwen4-35b-json-lora-field-review/).
 
 ## Contributing
 
