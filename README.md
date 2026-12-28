@@ -424,6 +424,7 @@ Most "awesome" lists are link dumps. This one is **annotated and verified**: eve
 - **[Behavior specs: an open standard for supervising long-horizon agents](https://www.braintrust.dev/blog/behavior-specs)** — Braintrust + Basis — <https://www.braintrust.dev/blog/behavior-specs> · *blog (Jul 29 2026)* — Open standard (agentbehavior.dev) for evaluating agent *process* rather than just outcomes, motivated by the observation that "a correct [outcome] does not tell you whether the agent reached it the right way." Specs are structured Markdown documents with six sections (Intent, Evidence, Decision, Execution, Recovery, Failure modes) applied across a trajectory; each graded true/false/NA. Practical origin: Basis accounting agents run for hours on complex tax returns — pass/fail on the final return misses dangerous intermediate steps. Includes open-source authoring skill and judge prompt. 🆕
 
 **Must-reads:** Anthropic (demystifying) · τ-bench · Lee (pass@k)
+- **[airbench](https://airbench.ai/leaderboard)** — airbench — <https://airbench.ai/leaderboard> · *benchmark/leaderboard* — Scores the whole agent setup (model + harness, hosted or on a local GPU) rather than the model: pass/fail tasks graded by code across vision, code, computer use and security, with harness, GPU and quantization recorded per run. 🆕
 
 ## 10 · Safety / adversarial evaluation (prompt injection, jailbreaks, action-authorization, benchmark auditing)
 
