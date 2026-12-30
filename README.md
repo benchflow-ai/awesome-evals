@@ -182,6 +182,7 @@ Most "awesome" lists are link dumps. This one is **annotated and verified**: eve
 - **[RAGChecker](https://github.com/amazon-science/RAGChecker)** — Amazon Science — <https://github.com/amazon-science/RAGChecker> — 🆕 claim-level diagnosis separating retriever vs generator errors.
 - **[continuous-eval (Relari)](https://github.com/relari-ai/continuous-eval)** — <https://github.com/relari-ai/continuous-eval> — modular per-module metrics across retrieval/generation/tool-use.
 - **[Tonic Validate](https://github.com/TonicAI/tonic_validate)** — <https://github.com/TonicAI/tonic_validate> — RAG metrics as a GitHub Action for CI.
+- **[Memora Checks](https://github.com/danielfullsite/memora-checks)** — <https://github.com/danielfullsite/memora-checks> — compares two ranked result sets locally to show which queries lost or gained a relevant source, even when average recall stays flat. 🆕
 
 ### 5d · LLM-as-judge / reward / verifier libraries
 - **[RewardHarness](https://github.com/TIGER-AI-Lab/RewardHarness)** — TIGER-AI-Lab et al. — <https://arxiv.org/abs/2605.08703> · *framework* — 🆕 evolves task-specific scoring skills and tools from preference demonstrations, producing image-editing judgments and a GRPO-compatible scalar reward without reward-model training.
