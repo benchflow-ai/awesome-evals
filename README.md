@@ -175,6 +175,7 @@ Most "awesome" lists are link dumps. This one is **annotated and verified**: eve
 - **[Open Multi-Agent evaluation](https://github.com/open-multi-agent/open-multi-agent)** — Open Multi-Agent — <https://github.com/open-multi-agent/open-multi-agent/blob/main/docs/evaluation.md> · *tool/framework* — 🆕 TypeScript-native, versioned EvalSets with offline JSON/Markdown/JUnit reports, baseline regression gates for CI, and opt-in production sampling that scores settled runs asynchronously without changing their results.
 - **[Vercel agent-eval](https://github.com/vercel-labs/agent-eval)** — <https://github.com/vercel-labs/agent-eval> — 🆕 A/B-test coding agents (Claude Code, Codex, Cursor) on custom tasks; pass-rate dashboards.
 - **[Autoevals](https://github.com/braintrustdata/autoevals)** — Braintrust — <https://github.com/braintrustdata/autoevals> — OSS scorer library (Factuality, relevance, security…) across Py/JS/Go/Ruby.
+- **[ARD & A2A Discovery Audit Action](https://github.com/ambayme-a11y/ard-a2a-github-action)** — Zero-dependency MIT GitHub Action & CLI that deterministically grades any domain's IETF DAWN ARD 1.0 manifest, `did:web`, A2A v0.3 JSON-RPC (`tasks/get -32001`), and `llms.txt` hygiene in CI without burning LLM tokens.
 
 ### 5c · RAG / retrieval evaluation
 - **[TruLens](https://github.com/truera/trulens)** — <https://github.com/truera/trulens> — instrumentation + "feedback functions" (the RAG triad), now OTel-based.
