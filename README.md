@@ -178,6 +178,7 @@ Most "awesome" lists are link dumps. This one is **annotated and verified**: eve
 
 ### 5c · RAG / retrieval evaluation
 - **[TruLens](https://github.com/truera/trulens)** — <https://github.com/truera/trulens> — instrumentation + "feedback functions" (the RAG triad), now OTel-based.
+- [AP-IQ](https://github.com/Artificial-Persona/ap-iq) - Open (MIT) benchmark measuring how well models use portable MCP context (instructions, memory, files, skills, and tools), scored on par (right tool, right time, fewest tries).
 - **[ARES](https://github.com/stanford-futuredata/ARES)** — Stanford — <https://github.com/stanford-futuredata/ARES> — synthetic queries + fine-tuned judges + prediction-powered inference for confidence intervals.
 - **[RAGChecker](https://github.com/amazon-science/RAGChecker)** — Amazon Science — <https://github.com/amazon-science/RAGChecker> — 🆕 claim-level diagnosis separating retriever vs generator errors.
 - **[continuous-eval (Relari)](https://github.com/relari-ai/continuous-eval)** — <https://github.com/relari-ai/continuous-eval> — modular per-module metrics across retrieval/generation/tool-use.
